@@ -672,6 +672,11 @@ _:future,
     width: auto;
 }
 
+.agent-main article .agent-note,
+.agent-main .agent-about{
+    margin-top: 4em;
+}
+
 /* === code === */
 .highlight .gutter,
 .highlight .code,

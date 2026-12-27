@@ -21,4 +21,7 @@ timezone: Asia/Shanghai
 collections:
   thought:
     output: true
-    permalink: /:collection/:title.html
+    permalink: /:collection/:title.htm
+  agent:
+    output: true
+    permalink: /:collection/:title.htmll

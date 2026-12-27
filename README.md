@@ -23,12 +23,14 @@ tips: 如果你没有切换ruby版本的需求，可以不用折腾ruby的版本
 2. 确保目录下存在 Gemfile 文件，默认安装最新版本的 Jelly
 3. 执行 `bundle install`，会自动安装相关的依赖
 
+tips：如果你升级了ruby版本，可能会遇到 bundle 版本对应不上的问题，可以用 `bundle update --bundle` 来更新 bundle 版本。
+
 ### 构建
 
 进入项目根目录，运行命令打包：
 
 ```
-bundle exec jekyll build
+bundle exec jekyll build --watch
 ```
 
 打包后的文件在 `_site` 目录下。
